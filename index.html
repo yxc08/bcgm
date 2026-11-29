@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>本草方药文库 · 中医古籍在线查阅平台</title>
+<meta name="description" content="本草方药文库，专注中医经典古籍数字化整理，收录《本草纲目》《医宗金鉴》《药方汇集》《杂病汇集》，提供本草、方剂、药方与杂病文献在线查阅。" />
+<meta name="keywords" content="本草方药文库,本草纲目,医宗金鉴,中医古籍,中药大全,方剂大全,药方汇集,杂病汇集,中医书籍在线阅读" />
+<link rel="shortcut icon" href="mp3/favicon.ico">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: "SimSun", "Songti SC", "Noto Serif SC", serif;
+            background: #f4ece0;
+            color: #5a3418;
+            line-height: 1.7;
+        }
+
+        /* ===== 顶部工具栏：搜索 + 翻页按钮 ===== */
+        .top-bar {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 18px 16px;
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        .search-box {
+            flex: 1;
+            max-width: 480px;
+            display: flex;
+            align-items: center;
+            border: 2px solid #b45a1e;
+            border-radius: 30px;
+            background: #fff;
+            padding: 0 16px;
+        }
+        .search-box input {
+            flex: 1;
+            height: 44px;
+            border: none;
+            outline: none;
+            font-size: 16px;
+            background: transparent;
+        }
+        .search-box .icon { color: #b45a1e; cursor: pointer; }
+        .btn {
+            height: 44px;
+            padding: 0 22px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            cursor: pointer;
+            color: #fff;
+            white-space: nowrap;
+        }
+        .btn-gray { background: #b9b2a8; }
+        .btn-brown { background: #b45a1e; }
+        .btn-brown:hover { background: #964815; }
+
+        /* ===== 大标题横幅 ===== */
+        .hero {
+            max-width: 1100px;
+            margin: 10px auto;
+            background: #ece0cf;
+            border-radius: 16px;
+            text-align: center;
+            padding: 34px 16px;
+        }
+        .hero h1 {
+            font-size: 36px;
+            color: #4a2810;
+            letter-spacing: 10px;
+            font-weight: 900;
+        }
+        .hero .subtitle { margin-top: 10px; color: #b45a1e; font-size: 16px; letter-spacing: 3px; }
+        .hero .intro { margin-top: 10px; color: #8a7258; font-size: 15px; max-width: 760px; margin-left: auto; margin-right: auto; }
+
+        /* ===== 书籍封面区（4本，换图直接改 img 的 src） ===== */
+        .books {
+            max-width: 1100px;
+            margin: 26px auto;
+            padding: 0 16px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+        }
+        .book-card {
+            background: #fffdf9;
+            border: 1px solid #e6d5c0;
+            border-radius: 16px;
+            padding: 18px;
+            text-align: center;
+            text-decoration: none;
+            color: #5a3418;
+            transition: box-shadow .2s;
+        }
+        .book-card:hover { box-shadow: 0 6px 18px rgba(150, 72, 21, .15); }
+        /* 封面图：把自己的图片命名 book1.jpg~book4.jpg 放进 assets 文件夹即可 */
+        .book-cover {
+            width: 100%;
+            height: 260px;
+            border-radius: 12px;
+            background: #ece0cf center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            margin-bottom: 14px;
+        }
+        .book-cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .book-cover .placeholder { color: #b89a78; font-size: 15px; }
+        .book-card h3 { font-size: 20px; margin-bottom: 6px; }
+        .book-card p { color: #8a7258; font-size: 14px; }
+
+        /* ===== 分类查询区 ===== */
+        .category-section {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 16px;
+        }
+        .category-title {
+            text-align: center;
+            color: #b45a1e;
+            font-size: 26px;
+            font-weight: bold;
+            margin-bottom: 20px;
+            letter-spacing: 4px;
+        }
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 18px;
+        }
+        .category-card {
+            background: #fffdf9;
+            border: 1px solid #e6d5c0;
+            border-radius: 16px;
+            padding: 22px 14px;
+            text-align: center;
+            text-decoration: none;
+            color: #5a3418;
+        }
+        .category-card:hover { box-shadow: 0 6px 18px rgba(150, 72, 21, .15); }
+        .category-card .icon { font-size: 34px; margin-bottom: 10px; }
+        .category-card h3 { font-size: 19px; margin-bottom: 4px; }
+        .category-card p { color: #8a7258; font-size: 13px; }
+
+        /* ===== 关于本站 ===== */
+        .site-disclaimer {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 26px 22px;
+            background: #fffdf9;
+            border: 1px solid #e6d5c0;
+            border-radius: 16px;
+            color: #5a3418;
+        }
+        .site-disclaimer h2 { font-size: 20px; color: #6b3a17; margin-bottom: 12px; letter-spacing: 2px; }
+        .site-disclaimer h3 { font-size: 16px; color: #b45a1e; margin: 18px 0 8px; }
+        .site-disclaimer p { margin: 6px 0; font-size: 14px; color: #6b4a2a; }
+        .site-disclaimer ul { margin: 6px 0 6px 20px; font-size: 14px; color: #6b4a2a; }
+        .site-disclaimer li { margin: 5px 0; }
+        .site-disclaimer .tip { color: #8a7258; }
+
+        /* ===== 底部版权 ===== */
+        footer {
+            max-width: 1100px;
+            margin: 40px auto 20px;
+            padding: 16px;
+            text-align: center;
+            color: #8a7258;
+            font-size: 14px;
+            border-top: 1px solid #e6d5c0;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 26px; letter-spacing: 6px; }
+            .top-bar .btn { padding: 0 14px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ===== 顶部工具栏 ===== -->
+   
+    <!-- ===== 大标题横幅 ===== -->
+    <div class="hero">
+        <h1>本草方药文库</h1>
+        <p class="subtitle">古本手写转录 · 简体整理注释本</p>
+        <p class="intro">收录《本草纲目》《医宗金鉴》等经典医籍，提供本草研读、方剂备查、药方检索与杂病文献参考，方便中医爱好者与从业者查阅古籍、梳理方药。</p>
+    </div>
+
+    <!-- ===== 四本古籍封面 =====
+        换封面方法：
+        1. 把自己的封面图放进 assets 文件夹，依次命名 book1.jpg、book2.jpg、book3.jpg、book4.jpg
+        2. 不想改文件名的话，直接修改下面 <img src="assets/xxx.jpg"> 里的路径
+        3. 改书名、简介就改卡片里的 h3 和 p；加新书就复制一整段 .book-card
+    -->
+    <div class="books">
+        <a class="book-card" href="bcgm/0本草纲目.html">
+            <div class="book-cover">
+                <img src="images/本草纲目.png" alt="本草纲目封面" onerror="this.style.display='none'">
+                
+            </div>
+            <h3>本草纲目</h3>
+            <p>五十二卷古本整理</p>
+        </a>
+        <a class="book-card" href="yzj/01伤寒论注.html">
+            <div class="book-cover">
+                <img src="images/医宗金鉴.png" alt="医宗金鉴封面" onerror="this.style.display='none'">
+          
+            </div>
+            <h3>医宗金鉴</h3>
+            <p>方剂分类备查</p>
+        </a>
+        <a class="book-card" href="yzj/伤寒论注01.html">
+            <div class="book-cover">
+                <img src="images/药方集.png" alt="药方汇集封面" onerror="this.style.display='none'">
+                
+            </div>
+            <h3>药方汇集</h3>
+            <p>古方配方检索</p>
+        </a>
+        <a class="book-card" href="zbj/zbj.html">
+            <div class="book-cover">
+                <img src="images/杂病集.png" alt="杂病汇集封面" onerror="this.style.display='none'">
+                
+            </div>
+            <h3>杂病汇集</h3>
+            <p>杂病论治参考</p>
+        </a>
+    </div>
+
+    <!-- ===== 中药分类查询（15部卡片，点击跳转本草纲目对应分部） ===== -->
+  
+    <div class="site-disclaimer">
+        <h2>关于本站</h2>
+        <p><strong>本草方药文库</strong>是中医古籍数字化查阅平台，以古本原文为底本，进行手写转录、简体整理与注释，保留古籍原意，降低古文阅读门槛。站点坚持轻量化设计，主打快速检索、安静研读，为中医爱好者、研习者打造一处线上古医书房。</p>
+
+        <h3>本站内容</h3>
+        <ul>
+            <li>《本草纲目》：五十二卷古本转录，查阅本草性味、功效、附方</li>
+            <li>《医宗金鉴》：方剂分类归档，按门类检索古方</li>
+            <li>《药方汇集》：历代配方汇集，查阅方药组成</li>
+            <li>《杂病汇集》：病症与古法论治参考</li>
+        </ul>
+
+        <h3>温馨提示</h3>
+        <p class="tip">本站内容仅作传统文化与中医古籍文献学习研究使用，<strong>不能替代执业医师诊断与处方</strong>，不构成任何诊疗建议。如有身体不适，请及时就医。</p>
+    </div>
+    <footer>
+        © 2026 本草方药文库 · 古本简体转录与自主注释整理本
+    </footer>  <script>
+        function doSearch() {
+            const kw = document.getElementById('searchInput').value.trim();
+            if (!kw) { alert('请输入药材名或部类名称'); return; }
+            window.location.href = 'bencao.html?kw=' + encodeURIComponent(kw);
+        }
+    </script>
+</body>
+</html>

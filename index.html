@@ -101,9 +101,9 @@
         /* 封面图：把自己的图片命名 book1.jpg~book4.jpg 放进 assets 文件夹即可 */
         .book-cover {
             width: 100%;
-            height: 260px;
+            aspect-ratio: 3 / 4;          /* 竖版书封框，整卡等比，不再被撑大 */
             border-radius: 12px;
-            background: #4a3728 center/cover no-repeat;
+            background: #f0e6d6;          /* 图片未铺满处露出纸色底 */
             display: flex;
             align-items: center;
             justify-content: center;
@@ -113,8 +113,15 @@
         .book-cover img {
             width: 100%;
             height: 100%;
-            object-fit: cover;
+            object-fit: contain;          /* 完整显示封面，不裁切书名 */
             display: block;
+        }
+        /* 图片缺失/加载失败时的占位，不再留空白框 */
+        .book-cover.no-img::after {
+            content: '封面待上传';
+            color: #8a7258;
+            font-size: 14px;
+            letter-spacing: 2px;
         }
         .book-cover .placeholder { color: #c9b293; font-size: 15px; }
         .book-card h3 { font-size: 20px; margin-bottom: 6px; }
@@ -207,7 +214,7 @@
     <div class="books">
         <a class="book-card" href="bcgm/0本草纲目.html">
             <div class="book-cover">
-                <img src="images/本草纲目.png" alt="本草纲目封面" onerror="this.style.display='none'">
+                <img src="images/本草纲目.png" alt="本草纲目封面" onerror="this.parentNode.classList.add('no-img');this.style.display='none'">
                 
             </div>
             <h3>本草纲目</h3>
@@ -215,7 +222,7 @@
         </a>
         <a class="book-card" href="yzj/医宗金鉴.html">
             <div class="book-cover">
-                <img src="images/医宗金鉴.png" alt="医宗金鉴封面" onerror="this.style.display='none'">
+                <img src="images/医宗金鉴.png" alt="医宗金鉴封面" onerror="this.parentNode.classList.add('no-img');this.style.display='none'">
           
             </div>
             <h3>医宗金鉴</h3>
@@ -223,7 +230,7 @@
         </a>
         <a class="book-card" href="yfj/药方汇集.html">
             <div class="book-cover">
-                <img src="images/药方集.png" alt="药方汇集封面" onerror="this.style.display='none'">
+                <img src="images/药方集.png" alt="药方汇集封面" onerror="this.parentNode.classList.add('no-img');this.style.display='none'">
                 
             </div>
             <h3>药方汇集</h3>
@@ -231,7 +238,7 @@
         </a>
         <a class="book-card" href="zbj/zbj.html">
             <div class="book-cover">
-                <img src="images/杂病集.png" alt="杂病汇集封面" onerror="this.style.display='none'">
+                <img src="images/杂病集.png" alt="杂病汇集封面" onerror="this.parentNode.classList.add('no-img');this.style.display='none'">
                 
             </div>
             <h3>杂病汇集</h3>

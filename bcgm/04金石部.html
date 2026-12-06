@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>金石部</title>
+<meta name="description" content="本草纲目,中医宝典,医宗金鉴,中医书籍,中医名著,中医古籍,中医书籍大全" />
+<meta name="keywords" content="医典包括中医书籍有:中药大全,方剂大全,中医经论,中医伤寒,中医金匮,中医诊治,中医本草,中医方言,中医内科,中医外科,中医儿科,中医妇科,中医五官,中医针灸,中医医论" />
+<link rel="shortcut icon" href="mp3/favicon.ico">	
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; font-family:"SimSun","宋体","STSong",serif; }
+  body {
+    background:#f4ece0; color:#5a3418; line-height:1.8; min-height:100vh;
+    transition:background-color .3s, color .3s;
+  }
+  body.dark-mode { background:#2d241a; color:#e8d5b8; }
+
+  /* ===== 顶部栏 ===== */
+  .top-bar {
+    position:sticky; top:0; z-index:1001;
+    height:56px; background:linear-gradient(180deg,#f4d9b0,#e7c99a);
+    border-bottom:1px solid #d9b382; display:flex; align-items:center;
+    justify-content:space-between; padding:0 16px; gap:10px; flex-wrap:wrap;
+    box-shadow:0 2px 6px rgba(0,0,0,0.12);
+  }
+  body.dark-mode .top-bar { background:#3d3022; border-color:#5a4433; box-shadow:0 2px 6px rgba(0,0,0,0.3); }
+  .top-left { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+  .book-title { font-size:17px; font-weight:bold; color:#6b3a17; letter-spacing:2px; }
+  body.dark-mode .book-title { color:#e8d5b8; }
+  .top-btn {
+    background:#b45a1e; color:#fff; border:none; border-radius:10px;
+    padding:8px 14px; font-size:14px; cursor:pointer; white-space:nowrap; font-family:inherit;
+  }
+  .top-btn:hover { background:#964815; }
+  .top-right { display:flex; gap:10px; align-items:center; }
+  .icon-btn {
+    width:38px; height:38px; border:none; border-radius:50%;
+    background:linear-gradient(90deg,#8b4513,#d2691e); color:#fff;
+    font-size:16px; cursor:pointer; display:flex; align-items:center;
+    justify-content:center; line-height:1; padding:0; flex:0 0 38px;
+  }
+  .icon-btn:hover { filter:brightness(1.1); }
+
+  /* ===== 横幅 ===== */
+  .hero { max-width:1100px; margin:22px auto 0; padding:0 16px; text-align:center; }
+  .hero .title { font-size:28px; color:#6b3a17; font-weight:bold; letter-spacing:4px; }
+  body.dark-mode .hero .title { color:#e8d5b8; }
+  .hero .sub { margin-top:8px; color:#8a7258; font-size:15px; }
+  body.dark-mode .hero .sub { color:#c9b293; }
+
+  /* ===== 搜索框 ===== */
+  .search-wrap { max-width:1100px; margin:18px auto 0; padding:0 16px; display:flex; justify-content:center; }
+  .search-box {
+    width:100%; max-width:480px; display:flex; align-items:center; gap:8px;
+    border:2px solid #b45a1e; border-radius:24px; background:#fff; padding:0 6px 0 18px;
+  }
+  body.dark-mode .search-box { background:#3d3022; border-color:#5a4433; }
+  .search-box input {
+    flex:1; height:40px; border:none; outline:none; background:transparent;
+    font-size:15px; font-family:inherit; color:#5a3418;
+  }
+  body.dark-mode .search-box input { color:#e8d5b8; }
+  .search-box input::placeholder { color:#8a7258; }
+  .search-btn {
+    height:34px; padding:0 16px; border:none; border-radius:18px; background:#b45a1e;
+    color:#fff; font-size:14px; cursor:pointer; font-family:inherit; white-space:nowrap;
+  }
+  .search-btn:hover { background:#964815; }
+
+  /* ===== 药方小长方块网格 ===== */
+  .formula-grid {
+    max-width:1100px; margin:22px auto 40px; padding:0 16px;
+    display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:12px;
+  }
+  .formula-card {
+    display:flex; flex-direction:column; justify-content:center; align-items:center;
+    min-height:52px; padding:10px 12px; text-decoration:none; text-align:center;
+    border:1.5px solid #964815; border-radius:10px; background:#b45a1e;
+    transition:filter .2s, box-shadow .2s;
+  }
+  .formula-card .name { color:#fff; font-size:16px; font-weight:bold; letter-spacing:1px; }
+  .formula-card .cat { color:rgba(255,255,255,.85); font-size:12px; margin-top:3px; }
+  .formula-card:hover { filter:brightness(1.08); box-shadow:0 4px 14px rgba(150,72,21,.2); }
+  .empty { grid-column:1/-1; text-align:center; color:#8a7258; padding:20px 0; }
+  body.dark-mode .empty { color:#c9b293; }
+
+  footer { max-width:1100px; margin:20px auto; padding:16px; text-align:center; color:#8a7258; font-size:14px; border-top:1px solid #e6d5c0; }
+  body.dark-mode footer { color:#c9b293; border-color:#5a4433; }
+
+  @media (max-width:600px) {
+    .hero .title { font-size:22px; letter-spacing:2px; }
+    .formula-grid { grid-template-columns:repeat(auto-fill,minmax(130px,1fr)); gap:10px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- 顶部栏 -->
+<div class="top-bar">
+  <div class="top-left">
+    <div class="book-title">金石部</div>
+    <button class="top-btn" id="btn-home">＜ 返回目录</button>
+  </div>
+  <div class="top-right">
+    <button class="icon-btn" id="btn-sun" title="切换古籍/日间模式">🌙</button>
+    <button class="icon-btn" id="btn-music" title="背景音乐">🎵</button>
+  </div>
+</div>
+
+<!-- 背景音乐 -->
+<audio id="bgMusic" autoplay loop muted>
+  <source src="mp3/你走以后我才敢说爱你 - 山野葫芦.mp3" type="audio/mpeg">
+</audio>
+
+<div class="hero">
+  <div class="title">金石部</div>
+  <div class="sub">古方配方检索 · 点击方名查看明细</div>
+</div>
+
+<div class="search-wrap">
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="输入药方名或分类搜索…">
+    <button class="search-btn" id="btn-search">搜索</button>
+  </div>
+</div>
+
+<div class="formula-grid" id="formula-grid"></div>
+
+<footer>© 2026 本草方药文库 · 古方配方备查</footer>
+
+<script src="金石部数据.js"></script>
+<script>
+  // 药方数据统一在 药方数据.js 里维护，本页自动读取
+
+  let darkMode = localStorage.getItem('darkMode') === '1';
+  const grid = document.getElementById('formula-grid');
+  const searchInput = document.getElementById('searchInput');
+  const btnSearch = document.getElementById('btn-search');
+  const btnSun = document.getElementById('btn-sun');
+  const btnHome = document.getElementById('btn-home');
+  const btnMusic = document.getElementById('btn-music');
+  const bgMusic = document.getElementById('bgMusic');
+
+  function applyTheme() {
+    document.body.classList.toggle('dark-mode', darkMode);
+    btnSun.textContent = darkMode ? '☀' : '🌙';
+    btnSun.title = darkMode ? '切换到日间模式' : '切换到古籍模式';
+  }
+
+  const list = (window.formulas && window.formulas.length) ? window.formulas : [];
+
+  // 按关键字渲染药方小长方块；匹配方名或分类；跳过空名项
+  function renderGrid(kw) {
+    const k = (kw || '').trim();
+    const all = list.filter(f => f.name);
+    const match = all.filter(f => !k || f.name.includes(k) || (f.cat || '').includes(k));
+    grid.innerHTML = '';
+    if (!match.length) {
+      grid.innerHTML = '<div class="empty">未找到相关药方</div>';
+      return;
+    }
+    match.forEach(function (f) {
+      const a = document.createElement('a');
+      a.className = 'formula-card';
+      a.href = '金石部明细.html?name=' + encodeURIComponent(f.name);
+      a.innerHTML = '<div class="name">' + f.name + '</div><div class="cat">' + (f.cat || '') + '</div>';
+      grid.appendChild(a);
+    });
+  }
+
+  searchInput.addEventListener('input', () => renderGrid(searchInput.value));
+  btnSearch.addEventListener('click', () => renderGrid(searchInput.value));
+  searchInput.addEventListener('keydown', e => { if (e.key === 'Enter') renderGrid(searchInput.value); });
+  btnHome.addEventListener('click', () => { location.href = '0本草纲目.html'; });
+
+  btnSun.addEventListener('click', () => {
+    darkMode = !darkMode;
+    localStorage.setItem('darkMode', darkMode ? '1' : '0');
+    applyTheme();
+  });
+
+  function syncMusicIcon() { btnMusic.textContent = bgMusic.paused ? '🎵' : '🔇'; }
+  bgMusic.play().then(syncMusicIcon).catch(syncMusicIcon);
+  btnMusic.addEventListener('click', () => {
+    bgMusic.muted = false;
+    if (bgMusic.paused) bgMusic.play(); else bgMusic.pause();
+    syncMusicIcon();
+  });
+  document.body.addEventListener('click', function startAutoPlay() {
+    bgMusic.muted = false; bgMusic.play(); syncMusicIcon();
+    document.body.removeEventListener('click', startAutoPlay);
+  }, { once: true });
+
+  applyTheme();
+  renderGrid('');
+</script>
+</body>
+</html>

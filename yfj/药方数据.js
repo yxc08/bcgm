@@ -5,31 +5,31 @@
 window.formulas = [
 	{
     "name": "独参汤",
-    "composition": "",
-    "effect": "",
-    "usage": "",
-    "taboo": ""
+    "composition": "人参　分两随人,随证添加",
+    "effect": "元气大虚,昏厥,脉微欲绝.及妇人崩产,脱血,血晕.",
+    "usage": "浓煎顿服,待元气渐回,随证加减.",
+    "taboo": "实热证,如高热便秘,不能与藜芦,五灵脂等中药同用。"
   },
 	{
     "name": "参附汤",
-    "composition": "",
-    "effect": "",
-    "usage": "",
-    "taboo": ""
+    "composition": "人参　附子（制",
+    "effect": "阴阳气血暴脱等证",
+    "usage": "水煎服",
+    "taboo": "实热证,如高热便秘,藜芦,五灵脂等中药同用。"
   },
 	{
     "name": "生脉饮",
-    "composition": "",
-    "effect": "",
-    "usage": "",
-    "taboo": ""
+    "composition": "人参　麦门冬　五味子",
+    "effect": "治热伤元气,气短倦怠,口渴出汗,益气复脉,养阴生津。",
+    "usage": "水煎服",
+    "taboo": "忌油腻生冷食物"
   },
 	{
     "name": "保元汤",
-    "composition": "",
-    "effect": "",
-    "usage": "",
-    "taboo": ""
+    "composition": "黄耆三钱,　人参二钱　,甘草一钱,　肉桂春夏二三分,　秋冬六七分,",
+    "effect": "男妇气虚之总方也.婴儿惊怯,痘家虚者,最宜.",
+    "usage": "水煎服",
+    "taboo": "忌油腻生冷食物"
   },
 	{
     "name": "四君子汤",

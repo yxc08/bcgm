@@ -605,6 +605,713 @@ window.formulas = [
     "usage": "",
     "taboo": ""
   },
+	{
+    "name": "人参泻肺汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "泻白散",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "阿胶散",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "二陈汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+{
+    "name": "温胆汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "小半夏汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "小半夏加茯苓汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "外台茯苓饮",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "礞石滚痰丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "指迷茯苓丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "金匮枳术汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桂苓甘术汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "疏凿饮子",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "葶苈大枣泻肺汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "苏葶定喘丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "舟车神佑丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+{
+    "name": "实脾饮",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "清脾饮",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "芍药汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "温脾汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "大黄附子汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "越鞠汤丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "四磨饮",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "备急丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "磁朱丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "石斛夜光丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "洗刀散",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "失笑散",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+{
+    "name": "独圣散",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "大黄虫丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "仙方活命饮",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "托里消毒散",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桂枝汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "麻黄汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "大青龙汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "小青龙汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "葛根汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桂枝麻黄各半汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桂枝二麻一汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桂枝二越婢一汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+{
+    "name": "越婢汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "麻黄杏仁甘草石膏汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "麻黄附子细辛汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桂枝加附子汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "芍药甘草附子汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桂枝甘草汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桂枝加芍药加大黄汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桂枝加芍药汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桂枝加大黄汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "小建中汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "炙甘草汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桂枝人参葛根黄芩黄连二汤合论",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+{
+    "name": "桂枝人参汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "葛根黄芩黄连汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "白虎汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "白虎加人参汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "猪苓汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "五苓散附茵陈五苓散",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桂枝汤去芍药加茯苓白术汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "十枣汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "大承气汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "小承气汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "调胃承气汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "更衣丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+{
+    "name": "麻仁丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "桃仁承气汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "抵当汤并丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "栀子豉汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "瓜蒂散",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "小陷胸汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "大陷胸汤丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "大黄黄连泻心汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "附子泻心汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "甘草泻心汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "生姜泻心汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "旋覆代赭石汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+{
+    "name": "栀子柏皮汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "麻黄连轺赤小豆汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "三物白散",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "茵陈蒿汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "小柴胡汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "大柴胡汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "柴胡桂枝汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "黄芩汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "黄连阿胶汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "理中汤丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "干姜附子汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+{
+    "name": "茯苓四逆汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "附子汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "四逆汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "通脉四逆汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "白通汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "白通加猪胆汁汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "真武汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "当归四逆汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "当归四逆加吴茱萸生姜汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "吴茱萸汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "乌梅丸",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+	{
+    "name": "赤石脂禹余粮汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
+{
+    "name": "白头翁汤",
+    "composition": "",
+    "effect": "",
+    "usage": "",
+    "taboo": ""
+  },
   {
     "name": "化疔内消散",
     "composition": "知母，贝母（去心，研），穿山甲（炙，研），蚤休，白及，乳香 ，天花粉，皂角刺，金银花，当归，赤芍药，生甘草，各3克。",
